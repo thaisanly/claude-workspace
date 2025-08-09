@@ -1,0 +1,77 @@
+{
+  "version": "2.0.0",
+  "tasks": [
+    {
+      "label": "start",
+      "type": "shell",
+      "command": "./start.sh",
+      "presentation": {
+        "echo": true,
+        "reveal": "always",
+        "focus": false,
+        "showReuseMessage": false
+      },
+      "problemMatcher": []
+    },
+    {
+      "label": "stop",
+      "type": "shell",
+      "command": "./stop.sh",
+      "presentation": {
+        "echo": true,
+        "reveal": "always",
+        "focus": false,
+        "showReuseMessage": false
+      },
+      "problemMatcher": []
+    },
+    {
+      "label": "monitor-api",
+      "type": "shell",
+      "command": "watch -n 0.3 'tmux capture-pane -t api -p 2>/dev/null | tail -20'",
+      "presentation": {
+        "echo": true,
+        "reveal": "always",
+        "focus": false,
+        "showReuseMessage": false
+      },
+      "problemMatcher": []
+    },
+    {
+      "label": "monitor-marketplace",
+      "type": "shell",
+      "command": "watch -n 0.3 'tmux capture-pane -t marketplace -S -100 -p 2>/dev/null'",
+      "presentation": {
+        "echo": true,
+        "reveal": "always",
+        "focus": false,
+        "showReuseMessage": false
+      },
+      "problemMatcher": []
+    },
+    {
+      "label": "monitor-admin",
+      "type": "shell",
+      "command": "watch -n 0.3 'tmux capture-pane -t admin -S -100 -p 2>/dev/null'",
+      "presentation": {
+        "echo": true,
+        "reveal": "always",
+        "focus": false,
+        "showReuseMessage": false
+      },
+      "problemMatcher": []
+    },
+    {
+      "label": "monitor-dealer",
+      "type": "shell",
+      "command": "watch -n 0.3 'tmux capture-pane -t dealer -S -100 -p 2>/dev/null'",
+      "presentation": {
+        "echo": true,
+        "reveal": "always",
+        "focus": false,
+        "showReuseMessage": false
+      },
+      "problemMatcher": []
+    }
+  ]
+}

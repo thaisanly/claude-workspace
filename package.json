@@ -1,0 +1,21 @@
+{
+  "name": "claude-workspace",
+  "version": "1.0.0",
+  "description": "Claude Workspace",
+  "license": "UNLICENSED",
+  "scripts": {
+    "openapi:build": "openapi.sh",
+    "setup": "yarn-reinstall.sh",
+    "stop": "./stop.sh",
+    "start": "./start.sh",
+    "build:kanban": "./build-vibekanban.sh",
+    "start:kanban": "BACKEND_PORT=3040 DISABLE_WORKTREE_ORPHAN_CLEANUP=true vibe-kanban"
+  },
+  "devDependencies": {
+    "@types/node": "^24.0.10",
+    "typescript": "^5.0.0"
+  },
+  "dependencies": {
+    "@playwright/test": "^1.54.1"
+  }
+}
